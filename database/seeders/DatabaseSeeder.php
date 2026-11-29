@@ -249,5 +249,7 @@ Staff: yard updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
